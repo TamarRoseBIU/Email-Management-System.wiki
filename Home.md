@@ -1,28 +1,27 @@
-# 🌟 Welcome to the MyEmailApp Wiki
+# 📧 Email-Management System
 
-> This is the official documentation space for the **MyEmailApp** project.  
-> Whether you're a developer, contributor, or just curious — you've come to the right place.
+Documentation for a full-stack email management application.
 
----
+## 🚀 Quick Start
+[Getting Started](Getting-Started) – Setup and installation guide
 
-## 📱 About the Project
+## Project Overview
+Email-Management-System is a full-stack email system that includes:
+- 📱 Android mobile app (Kotlin, Jetpack Compose, Room)
+- 💻 React web client with responsive design
+- ⚙️ Node.js backend with MongoDB
+- 🐳 Docker containerization
 
-**MyEmailApp** is a full-stack email management system with:
+## Tech Stack
+| Component       | Technologies                            |
+|-----------------|-----------------------------------------|
+| Web Frontend    | React, TailwindCSS, Axios               |
+| Mobile Frontend | Android, Kotlin, Jetpack Compose, Room  |
+| Backend         | Node.js, Express, MongoDB               |
+| DevOps          | Docker, Docker Compose                  |
+| Authentication  | JWT                                     |
 
-- 📲 A modern **Android app** built with MVVM architecture
-- 💻 A responsive **React** web client for accessing emails from any browser
-- 🐳 A **Dockerized backend** with Node.js + MongoDB for smooth development and deployment
-
----
-
-## 🚀 Technologies Used
-
-| Layer             | Tech Stack                             |
-| ----------------- | -------------------------------------- |
-| Frontend (Web)    | React, TailwindCSS, Axios              |
-| Frontend (Mobile) | Android, Kotlin, Jetpack Compose, Room |
-| Backend           | Node.js, Express, MongoDB              |
-| DevOps            | Docker, Docker Compose                 |
-| Authentication    | JWT                                    |
-
----
+## 📚 Documentation
+- [Getting Started](Getting-Started) – Setup and installation
+- [Backend](Backend) – API and server details
+- [Architecture](Architecture) – System design overview
