@@ -14,5 +14,3 @@ MyEmailApp is a **multi-platform email system** built on a client-server archite
 3. Emails and labels are stored in **MongoDB**.
 4. Docker enables consistent deployment environments.
 
-## Diagram
-*(Insert system diagram image here)*
